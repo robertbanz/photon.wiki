@@ -33,4 +33,7 @@ All of these components (with exception of cr_daemon) will run on any modern UNI
 
 ## Requirements for the cr_daemon
 The CR daemon has some special needs, as it's job is to interface with a kernel module written for FreeBSD 2.2.x that provides for the specific timing requirements for the time-division-multiplexed communications with the central radio. See the readme file in libsrc/cycldvr for more information on setting this up.
+TODO: This needs more documentation.
+
+
 
